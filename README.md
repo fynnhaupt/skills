@@ -35,8 +35,8 @@ Each workflow skill is one step you start yourself; they carry a request to a me
 
 1. `/scope`: grill a request into its problem, behaviour, boundaries, and acceptance criteria.
 2. `/to-spec`: work out the approach and file the spec as a GitHub issue.
-3. `/to-tasks <spec-issue>`: split the spec into tasks, filed as its sub-issues.
-4. `/to-pr <task-issue>`: implement one task on its own branch and open a PR for review.
+3. `/to-tasks <spec-issue>`: split the spec into tasks, filed as its sub-issues. Skipped when the spec fits one PR.
+4. `/to-pr <task-issue>`: implement one task, or a spec that fits one PR, on its own branch and open a PR for review.
 5. `/rework-pr <pr>`: make the changes a review asked for and hand the PR back to review.
 6. `/cleanup <task-issue>`: after the merge, clear the task's labels, worktree, and branch, and close the spec once every task is done.
 

@@ -33,5 +33,5 @@ One document describing a request's what and why and how it will be built, kept 
 _Avoid_: PRD, design doc, plan
 
 **Task**:
-One vertical slice of a spec, implemented in one PR, kept as a sub-issue of the spec.
+One vertical slice of a spec, implemented in one PR, kept as a sub-issue of the spec. A spec that fits one PR is its own task, with no sub-issue.
 _Avoid_: ticket, story, issue
