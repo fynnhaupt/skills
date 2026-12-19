@@ -1,5 +1,11 @@
 # @fynnhaupt/skills
 
+## 1.5.0
+
+### Minor Changes
+
+- [#45](https://github.com/fynnhaupt/skills/pull/45) [`1e4f0f6`](https://github.com/fynnhaupt/skills/commit/1e4f0f6b2d219dbcd1e110f749dad1d8906a91ea) Thanks [@fynnhaupt](https://github.com/fynnhaupt)! - Mark filed tasks, and specs that fit one PR, with `status: ready`; `to-pr` picks only tasks that carry it.
+
 ## 1.4.0
 
 ### Minor Changes
