@@ -1,5 +1,11 @@
 # @fynnhaupt/skills
 
+## 1.4.0
+
+### Minor Changes
+
+- [#43](https://github.com/fynnhaupt/skills/pull/43) [`7a65c52`](https://github.com/fynnhaupt/skills/commit/7a65c528e985cb73cc9b28eb9975ca6bfc62857e) Thanks [@fynnhaupt](https://github.com/fynnhaupt)! - A spec that fits one PR now skips `/to-tasks`: `to-spec` pushes its docs to the branch `to-pr` builds on and points to `/to-pr <spec>`, and `to-pr`, `rework-pr`, and `cleanup` take the spec issue as its own task.
+
 ## 1.3.0
 
 ### Minor Changes
