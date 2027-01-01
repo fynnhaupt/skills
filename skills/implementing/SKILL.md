@@ -11,7 +11,7 @@ Ask the user every question, including a confirmation, through your harness's in
 
 ## Steps
 
-1. **Read the work.** For a task issue, read it and its parent spec. Then read the code it touches. Done when you can name the modules it changes and the seams to test.
+1. **Read the work.** For a task issue, read it and its parent spec through the `forge` skill. Then read the code it touches. Done when you can name the modules it changes and the seams to test.
 2. **Build it.** If the project has a test runner, drive the code with the `testing` skill; otherwise build it directly. Run the affected tests and the typecheck, where the project has them, as you go. When the work leaves a choice open that changes behaviour, ask the user instead of guessing. Done when everything the work asks is met, such as every acceptance criterion of a task.
 3. **Check it.** Run the full test suite and every check the project uses, such as the typecheck, linter, and formatter. A check that also fails on the base was failing before: report it, don't fix it. Done when every other check passes.
 4. **Commit** to the current branch, following the project's commit conventions. Done when `git status` is clean.
