@@ -9,6 +9,8 @@ disable-model-invocation: true
 
 Clean up after a **task** whose PR is merged: drop its status labels, remove its worktree and branch, and close its parent **spec** once every task of the spec is done. A spec with no task sub-issues is its own task: its PR's merge closes it, so step 4 has nothing left to do.
 
+Work with issues, PRs, and labels through the `forge` skill.
+
 Ask the user every question, including a confirmation, through your harness's interactive question tool when it has one (e.g. `AskUserQuestion` in Claude Code), with the likely replies as options; show anything they must review, such as an issue body, as text first. Only without such a tool, type the question as text.
 
 ## Steps

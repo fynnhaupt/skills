@@ -21,6 +21,10 @@ _Avoid_: ADR
 A rule for how recurring work is done in this repo, grouped by topic.
 _Avoid_: guideline, standard
 
+**Forge**:
+The service that hosts a repo's issues and PRs: GitHub or Forgejo.
+_Avoid_: platform, host, provider
+
 **Request**:
 The raw ask a piece of work starts from, before it is scoped.
 _Avoid_: story
@@ -29,9 +33,9 @@ _Avoid_: story
 A request's settled problem, behaviour, boundaries, acceptance criteria, and constraints, confirmed by the user and held in the conversation until it becomes a spec.
 
 **Spec**:
-One document describing a request's what and why and how it will be built, kept as a GitHub issue.
+One document describing a request's what and why and how it will be built, kept as an issue.
 _Avoid_: PRD, design doc, plan
 
 **Task**:
-One vertical slice of a spec, implemented in one PR, kept as a sub-issue of the spec. A spec that fits one PR is its own task, with no sub-issue.
+One vertical slice of a spec, implemented in one PR, kept as a sub-issue of the spec (on Forgejo, an issue the spec depends on). A spec that fits one PR is its own task, with no sub-issue.
 _Avoid_: ticket, story, issue

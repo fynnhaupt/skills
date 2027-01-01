@@ -16,7 +16,7 @@ My collection of agent skills I use every day to automate my workflow:
 
 1. **Reusable**: Covers the tasks that come up again and again.
 2. **One workflow**: Each skill covers one step, and together they form a single workflow.
-3. **Built around GitHub**: Specs and tasks are issues, work lands through PRs, and status lives in labels.
+3. **Built around issues and PRs**: On GitHub or Forgejo, specs and tasks are issues, work lands through PRs, and status lives in labels.
 4. **Isolated**: `/to-pr` and `/rework-pr` work in a git worktree when possible, so your own checkout stays untouched; `/cleanup` removes it after the merge.
 
 Every skill here comes from my own everyday work and is refined through use.
@@ -34,7 +34,7 @@ npx skills@latest add fynnhaupt/skills
 Each workflow skill is one step you start yourself; they carry a request to a merged PR:
 
 1. `/scope`: grill a request into its problem, behaviour, boundaries, and acceptance criteria.
-2. `/to-spec`: work out the approach and file the spec as a GitHub issue.
+2. `/to-spec`: work out the approach and file the spec as an issue.
 3. `/to-tasks <spec-issue>`: split the spec into tasks, filed as its sub-issues. Skipped when the spec fits one PR.
 4. `/to-pr <task-issue>`: implement one task, or a spec that fits one PR, on its own branch and open a PR for review.
 5. `/rework-pr <pr>`: make the changes a review asked for and hand the PR back to review.
@@ -42,6 +42,7 @@ Each workflow skill is one step you start yourself; they carry a request to a me
 
 The workflow skills build on these building blocks, which you can also use on their own:
 
+- `forge`: work with issues, PRs, and labels on GitHub or Forgejo.
 - `grilling`: question you one decision at a time until a plan holds.
 - `documenting`: record terms, decisions, and conventions in `docs/`.
 - `testing`: drive code test-first through its seams.
@@ -50,7 +51,12 @@ The workflow skills build on these building blocks, which you can also use on th
 
 ## Requirements
 
-The workflow needs a GitHub repository and the [GitHub CLI](https://cli.github.com/) (`gh`), logged in. The building blocks work in any git repository.
+The workflow and `forge` need a repository on one of these forges and its CLI, logged in:
+
+- GitHub with the [GitHub CLI](https://cli.github.com/) (`gh`)
+- Forgejo with the [Forgejo CLI](https://codeberg.org/forgejo-contrib/forgejo-cli) (`fj`) 0.7.0 or later, and issue dependencies enabled in the repository
+
+The other building blocks work in any git repository.
 
 ## Credits
 
