@@ -1,5 +1,11 @@
 # @fynnhaupt/skills
 
+## 1.6.0
+
+### Minor Changes
+
+- [#48](https://github.com/fynnhaupt/skills/pull/48) [`09582b1`](https://github.com/fynnhaupt/skills/commit/09582b18ac57b9f218622b3110f78338faf47c93) Thanks [@fynnhaupt](https://github.com/fynnhaupt)! - The workflow now also runs on Forgejo through the `fj` CLI. Add `forge`, a building block that picks GitHub or Forgejo from the repo's remote and says how to handle issues, PRs, and labels there; every skill that touches them uses it.
+
 ## 1.5.0
 
 ### Minor Changes
